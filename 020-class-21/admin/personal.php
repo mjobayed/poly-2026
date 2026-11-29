@@ -25,6 +25,10 @@ include "./sidebar.php";
                         $turl = $conn->real_escape_string($_POST["turl"]);
                         $lurl = $conn->real_escape_string($_POST["lurl"]);
                         $iurl = $conn->real_escape_string($_POST["iurl"]);
+
+                        $pimage_name = $_FILES["pimg"]["name"];
+                        $pimage_size = $_FILES["pimg"]["size"];
+                        $pimage_tmp = $_FILES["pimg"]["tmp_name"];
                     }
                     ?>
                         <div class="bg-secondary rounded h-100 p-4">
