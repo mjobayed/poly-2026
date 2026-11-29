@@ -39,6 +39,7 @@ include "./sidebar.php";
                         $presult = $conn->query($psql);
 
                         if ($presult) {
+                            move_uploaded_file($pimage_tmp, $upload_img);
                             echo '<div class="alert alert-success" role="alert">
                             Data successfully inserted!
                             </div>';
