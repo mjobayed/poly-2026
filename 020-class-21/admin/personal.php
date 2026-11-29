@@ -1,5 +1,6 @@
 <?php
 session_start();
+$conn = include "../db.php";
 if ($_SESSION['ulogin'] != true) {
     header('location:../login.php');
 }
