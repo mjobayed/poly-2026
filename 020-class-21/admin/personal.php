@@ -29,6 +29,24 @@ include "./sidebar.php";
                         $pimage_name = $_FILES["pimg"]["name"];
                         $pimage_size = $_FILES["pimg"]["size"];
                         $pimage_tmp = $_FILES["pimg"]["tmp_name"];
+                        $upload_img = "upload/$pimage_name";
+
+                        $pstatus = "Active";
+                        $pslug = uniqid();
+
+                        $psql = "INSERT INTO personal (ps_id, ps_name, ps_des, ps_img, ps_furl, ps_turl, ps_lurl, ps_iurl, ps_status, ps_slug) VALUES ('$pname', '$pdes', '$upload_img', '$furl', '$turl', '$lurl', '$iurl', '$pstatus', '$pslug')";
+
+                        $presult = $conn->query($psql);
+
+                        if ($presult) {
+                            echo '<div class="alert alert-success" role="alert">
+                            Data successfully inserted!
+                            </div>';
+                        } else {
+                            echo '<div class="alert alert-warning" role="alert">
+                            Data insertion failed!
+                            </div>';
+                        }
                     }
                     ?>
                         <div class="bg-secondary rounded h-100 p-4">
