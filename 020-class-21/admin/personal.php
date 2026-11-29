@@ -19,25 +19,12 @@ include "./sidebar.php";
                     <div class="col-sm-12 col-xl-8">
                     <?php
                     if (isset($_POST["save"])) {
-                        $pname = $_POST["pname"];
-                        $pdes = $_POST["pdes"];
-                        $furl = $_POST["furl"];
-                        $turl = $_POST["turl"];
-                        $lurl = $_POST["lurl"];
-                        $iurl = $_POST["iurl"];
-
-                        $pname = $conn->real_escape_string($pname);
-                        $pdes = $conn->real_escape_string($pdes);
-                        $furl = $conn->real_escape_string($furl);
-                        $turl = $conn->real_escape_string($turl);
-                        $lurl = $conn->real_escape_string($lurl);
-                        $iurl = $conn->real_escape_string($iurl);
-                        echo $pname;
-                        echo $pdes;
-                        echo $furl;
-                        echo $turl;
-                        echo $lurl;
-                        echo $iurl;
+                        $pname = $conn->real_escape_string($_POST["pname"]);
+                        $pdes = $conn->real_escape_string($_POST["pdes"]);
+                        $furl = $conn->real_escape_string($_POST["furl"]);
+                        $turl = $conn->real_escape_string($_POST["turl"]);
+                        $lurl = $conn->real_escape_string($_POST["lurl"]);
+                        $iurl = $conn->real_escape_string($_POST["iurl"]);
                     }
                     ?>
                         <div class="bg-secondary rounded h-100 p-4">
