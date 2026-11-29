@@ -16,6 +16,16 @@ include "./sidebar.php";
             <div class="container-fluid pt-4 px-4">
                 <div class="row g-4 justify-content-center">
                     <div class="col-sm-12 col-xl-8">
+                    <?php
+                    if (isset($_POST["save"])) {
+                        $pname = $_POST["pname"];
+                        $pdes = $_POST["pdes"];
+                        $furl = $_POST["furl"];
+                        $turl = $_POST["turl"];
+                        $lurl = $_POST["lurl"];
+                        $iurl = $_POST["iurl"];
+                    }
+                    ?>
                         <div class="bg-secondary rounded h-100 p-4">
                             <form action="" method="post" enctype="multipart/form-data">
                                 <div class="mb-3">
