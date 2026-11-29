@@ -34,7 +34,7 @@ include "./sidebar.php";
                         $pstatus = "Active";
                         $pslug = uniqid();
 
-                        $psql = "INSERT INTO personal (ps_id, ps_name, ps_des, ps_img, ps_furl, ps_turl, ps_lurl, ps_iurl, ps_status, ps_slug) VALUES ('$pname', '$pdes', '$upload_img', '$furl', '$turl', '$lurl', '$iurl', '$pstatus', '$pslug')";
+                        $psql = "INSERT INTO personal (ps_name, ps_des, ps_img, ps_furl, ps_turl, ps_lurl, ps_iurl, ps_status, ps_slug) VALUES ('$pname', '$pdes', '$upload_img', '$furl', '$turl', '$lurl', '$iurl', '$pstatus', '$pslug')";
 
                         $presult = $conn->query($psql);
 
