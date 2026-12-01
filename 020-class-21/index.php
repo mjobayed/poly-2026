@@ -12,10 +12,10 @@ $irows = $iresult->fetch_assoc();
 ?>
                     <div class="d-flex flex-column h-100 text-center overflow-auto shadow">
                         <img class="w-100 img-fluid mb-4" src="img/profile.jpg" alt="Image">
-                        <h1 class="text-primary mt-2">John Doe</h1>
+                        <h1 class="text-primary mt-2"><?= $irows["ps_name"] ?></h1>
                         <div class="mb-4" style="height: 22px;">
                             <h4 class="typed-text-output d-inline-block text-light"></h4>
-                            <div class="typed-text d-none">Web Designer, Web Developer, Front End Developer, Apps Designer, Apps Developer</div>
+                            <div class="typed-text d-none"><?= $irows["ps_des"] ?></div>
                         </div>
                         <div class="d-flex justify-content-center mt-auto mb-3">
                             <a class="btn btn-secondary btn-square mx-1" href="#"><i class="fab fa-twitter"></i></a>
