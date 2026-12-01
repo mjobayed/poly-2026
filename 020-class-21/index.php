@@ -5,6 +5,11 @@ include "./header.php";
         <div class="container">
             <div class="row g-5">
                 <div class="col-lg-4 sticky-lg-top vh-100">
+<?php
+$isql = "SELECT * FROM personal";
+$iresult = $conn->query($isql);
+$irows = $iresult->fetch_assoc();
+?>
                     <div class="d-flex flex-column h-100 text-center overflow-auto shadow">
                         <img class="w-100 img-fluid mb-4" src="img/profile.jpg" alt="Image">
                         <h1 class="text-primary mt-2">John Doe</h1>
