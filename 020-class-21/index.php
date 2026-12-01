@@ -6,7 +6,7 @@ include "./header.php";
             <div class="row g-5">
                 <div class="col-lg-4 sticky-lg-top vh-100">
 <?php
-$isql = "SELECT * FROM personal";
+$isql = "SELECT * FROM personal WHERE ps_status = 'Active' ORDER BY ps_id DESC";
 $iresult = $conn->query($isql);
 $irows = $iresult->fetch_assoc();
 ?>
