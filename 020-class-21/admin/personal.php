@@ -49,7 +49,7 @@ include "./sidebar.php";
                             </div>';
                         }
                     }
-                    ?>
+?>
                         <div class="bg-secondary rounded h-100 p-4">
                             <form action="" method="post" enctype="multipart/form-data">
                                 <div class="mb-3">
@@ -82,6 +82,45 @@ include "./sidebar.php";
                                 </div>
                                 <button type="submit" name="save" class="btn btn-primary">Save</button>
                             </form>
+                        </div>
+                    </div>
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-sm-12 col-xl-12">
+                            <div class="bg-secondary rounded h-100 p-4">
+                            <h6 class="mb-4">Bordered Table</h6>
+                                <table class="table table-bordered">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Image</th>
+                                            <th scope="col">Name</th>
+                                            <th scope="col">Desination</th>
+                                            <th scope="col">Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+<?php
+$tsql = "SELECT * FROM personal";
+$tresult = $conn->query($tsql);
+
+while ($trows = $tresult->fetch_assoc()) {
+    $img = $trows["ps_img"];
+    $name = $trows["ps_name"];
+    $des = $trows["ps_des"];
+    $status = $trows["ps_status"];
+
+    echo "
+    <tr>
+        <td><img src='$img' width='70px' /></td>
+        <td>$name</td>
+        <td>$des</td>
+        <td>$status</td>
+    </tr>";
+}
+?>
+
+                                    </tbody>
+                                </table>
+                            </div>
                         </div>
                     </div>
                 </div>
