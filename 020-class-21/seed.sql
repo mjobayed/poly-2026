@@ -28,3 +28,8 @@ CREATE TABLE personal (
 );
 
 INSERT INTO cv_user (u_name, u_phone, u_email, u_username, u_password, u_status, u_slug) VALUES ('Md. Raju Islam', '01578653234', 'hello@rajus.com', 'rajus', 'Notreallyapassword', 'Active', '6b0284404aa93');
+
+INSERT INTO personal (ps_name, ps_des, ps_img, ps_furl, ps_turl, ps_lurl, ps_iurl, ps_status, ps_slug) VALUES
+    ('Md. Jobayed Islam', 'Tester of code', 'upload/image-01.png', 'https://facebook.com/none', 'https://x.com/mjobayedislam', 'https://linkedin.com/none', 'https://instagram.com/none', 'Active', '6b0bbea9f31aa'),
+    ('Jubayed Reza Dibbo', 'Web Developer', 'upload/image-02.png', 'https://facebook.com/none', 'https://x.com/none', 'https://linkedin.com/none', 'https://instagram.com/none', 'Active', '6b0e5cd7c00d5'),
+    ('Md. Musanur Islam', 'Managing Director', 'upload/image-01.png', 'https://facebook.com/none', 'https://x.com/none', 'https://linkedin.com/none', 'https://instagram.com/none', 'Active', '6b0e5cd7c00d5');
