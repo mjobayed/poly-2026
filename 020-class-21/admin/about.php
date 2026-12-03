@@ -96,28 +96,46 @@ include "./sidebar.php";
                                 <table class="table table-bordered">
                                     <thead>
                                         <tr>
-                                            <th scope="col">Image</th>
                                             <th scope="col">Name</th>
-                                            <th scope="col">Desination</th>
+                                            <th scope="col">Description</th>
+                                            <th scope="col">Degree</th>
+                                            <th scope="col">Phone</th>
+                                            <th scope="col">Address</th>
+                                            <th scope="col">Birthday</th>
+                                            <th scope="col">Experience</th>
+                                            <th scope="col">Email</th>
+                                            <th scope="col">Freelance</th>
                                             <th scope="col">Status</th>
                                         </tr>
                                     </thead>
                                     <tbody>
 <?php
-$tsql = "SELECT * FROM personal";
-$tresult = $conn->query($tsql);
+$asql = "SELECT * FROM about";
+$aresult = $conn->query($asql);
 
-while ($trows = $tresult->fetch_assoc()) {
-    $img = $trows["ps_img"];
-    $name = $trows["ps_name"];
-    $des = $trows["ps_des"];
-    $status = $trows["ps_status"];
+while ($arows = $aresult->fetch_assoc()) {
+    $name = $arows["a_name"];
+    $des = $arows["a_des"];
+    $deg = $arows["a_deg"];
+    $phone = $arows["a_phone"];
+    $add = $arows["a_add"];
+    $birthday = $arows["a_birthday"];
+    $exp = $arows["a_exp"];
+    $email = $arows["a_email"];
+    $free = $arows["a_free"];
+    $status = $arows["a_status"];
 
     echo "
     <tr>
-        <td><img src='$img' width='70px' /></td>
         <td>$name</td>
         <td>$des</td>
+        <td>$deg</td>
+        <td>$phone</td>
+        <td>$add</td>
+        <td>$birthday</td>
+        <td>$exp</td>
+        <td>$email</td>
+        <td>$free</td>
         <td>$status</td>
     </tr>";
 }
