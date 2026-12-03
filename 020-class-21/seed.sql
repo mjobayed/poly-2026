@@ -27,6 +27,21 @@ CREATE TABLE personal (
     ps_slug VARCHAR(100) NULL
 );
 
+CREATE TABLE about (
+    a_id INT AUTO_INCREMENT PRIMARY KEY,
+    a_name VARCHAR(255) NULL,
+    a_des TEXT NULL,
+    a_deg VARCHAR(100) NULL,
+    a_phone VARCHAR(100) NULL,
+    a_add TEXT NULL,
+    a_birthday VARCHAR(100) NULL,
+    a_exp VARCHAR(100) NULL,
+    a_email VARCHAR(100) NULL,
+    a_free VARCHAR(100) NULL,
+    a_status VARCHAR(100) NULL,
+    a_slug VARCHAR(100) NULL
+);
+
 INSERT INTO cv_user (u_name, u_phone, u_email, u_username, u_password, u_status, u_slug) VALUES ('Md. Raju Islam', '01578653234', 'hello@rajus.com', 'rajus', 'Notreallyapassword', 'Active', '6b0284404aa93');
 
 INSERT INTO personal (ps_name, ps_des, ps_img, ps_furl, ps_turl, ps_lurl, ps_iurl, ps_status, ps_slug) VALUES
