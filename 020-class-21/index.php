@@ -9,6 +9,10 @@ include "./header.php";
 $isql = "SELECT * FROM personal WHERE ps_status = 'Active' ORDER BY ps_id DESC";
 $iresult = $conn->query($isql);
 $irows = $iresult->fetch_assoc();
+
+$dsql = "SELECT * FROM about WHERE a_status = 'Active' ORDER BY a_id DESC";
+$dresult = $conn->query($dsql);
+$drows = $dresult->fetch_assoc();
 ?>
                     <div class="d-flex flex-column h-100 text-center overflow-auto shadow">
                         <img class="w-100 img-fluid mb-4" src="admin/<?= $irows["ps_img"] ?>" alt="Image">
@@ -33,31 +37,31 @@ $irows = $iresult->fetch_assoc();
                     <!-- About Start -->
                     <section class="py-5 border-bottom wow fadeInUp" data-wow-delay="0.1s">
                         <h1 class="title pb-3 mb-5">About Me</h1>
-                        <p>Diam rebum sea stet rebum ea. Et kasd amet et accusam elitr voluptua. Tempor dolore sit et accusam ipsum erat duo. Gubergren et takimata dolor duo amet et sanctus elitr lorem. Ipsum amet duo rebum dolor labore. No diam duo lorem elitr dolor takimata elitr no. Magna et gubergren duo ipsum sed, amet ea voluptua dolores voluptua dolor ipsum et. Sit takimata erat consetetur invidunt lorem consetetur. Lorem magna diam vero nonumy. Aliquyam diam voluptua magna et magna nonumy. Accusam rebum clita et sit vero lorem, voluptua amet sit eos no et labore vero, et consetetur justo et et sit aliquyam labore, sit erat lorem justo dolores kasd est sit. Dolor et accusam ea et dolor sit.</p>
+                        <p><?= $drows["a_des"] ?></p>
                         <div class="row mb-4">
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Name:</span> John Doe
+                                <span class="fw-medium text-primary">Name:</span> <?= $drows["a_name"] ?>
                             </div>
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Birthday:</span> 1 April 1990
+                                <span class="fw-medium text-primary">Birthday:</span> <?= $drows["a_birthday"] ?>
                             </div>
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Degree:</span> Master
+                                <span class="fw-medium text-primary">Degree:</span> <?= $drows["a_deg"] ?>
                             </div>
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Experience:</span> 10 Years
+                                <span class="fw-medium text-primary">Experience:</span> <?= $drows["a_exp"] ?>
                             </div>
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Phone:</span> +012 345 6789
+                                <span class="fw-medium text-primary">Phone:</span> <?= $drows["a_phone"] ?>
                             </div>
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Email:</span> info@example.com
+                                <span class="fw-medium text-primary">Email:</span> <?= $drows["a_email"] ?>
                             </div>
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Address:</span> 123 Street, New York, USA
+                                <span class="fw-medium text-primary">Address:</span> <?= $drows["a_add"] ?>
                             </div>
                             <div class="col-sm-6 py-1">
-                                <span class="fw-medium text-primary">Freelance:</span> Available
+                                <span class="fw-medium text-primary">Freelance:</span> <?= $drows["a_free"] ?>
                             </div>
                         </div>
                         <div class="row g-4">
