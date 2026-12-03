@@ -6,11 +6,11 @@ include "./header.php";
             <div class="row g-5">
                 <div class="col-lg-4 sticky-lg-top vh-100">
 <?php
-$isql = "SELECT * FROM personal WHERE ps_status = 'Active' ORDER BY ps_id DESC";
+$isql = "SELECT * FROM personal WHERE ps_status = 'Active' ORDER BY ps_id";
 $iresult = $conn->query($isql);
 $irows = $iresult->fetch_assoc();
 
-$dsql = "SELECT * FROM about WHERE a_status = 'Active' ORDER BY a_id DESC";
+$dsql = "SELECT * FROM about WHERE a_status = 'Active' ORDER BY a_id";
 $dresult = $conn->query($dsql);
 $drows = $dresult->fetch_assoc();
 ?>
